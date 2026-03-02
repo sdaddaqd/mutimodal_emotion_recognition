@@ -1,0 +1,25 @@
+# 深度学习模型文件（Git 不会上传）
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+*.model
+*.onnx
+*.pkl
+*.joblib
+*.xlsx
+
+
+# 数据集、大文件
+data/
+dataset/
+raw_data/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 日志
+logs/
+*.log

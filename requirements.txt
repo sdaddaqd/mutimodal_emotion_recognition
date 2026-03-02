@@ -1,0 +1,13 @@
+pandas
+numpy==1.23.5
+torch==2.1.2
+torchaudio
+torchvision
+transformers==4.30.2
+sentence-transformers
+scikit-learn
+matplotlib
+seaborn
+opencv-python
+librosa==0.10.1
+scipy==1.10.1
